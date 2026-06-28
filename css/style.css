@@ -413,7 +413,8 @@ img {
     fill: white;
 }
 .home_blob-img {
-    width: 185px;
+    width: 245px;
+    height: 256px;
     transition: 0.5s;
 }
 .home_blob-img:hover {

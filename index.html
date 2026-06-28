@@ -47,7 +47,7 @@
                         </a>
                     </li>
                     <li class="nav_item">
-                        <a href="#contact" class="nav-link contact">
+                        <a href="#contact" class="nav_link nav-link contact">
                             <i class="uil uil-message nav_icon"></i> Contact Me
                         </a>
                     </li>
@@ -88,7 +88,7 @@
                             class="home_social-icon">
                             <i class="uil uil-github-alt"></i>
                         </a>
-                        <a id="contact-phone" href="https://twitter.com/Ritikrana099" target="_blank"
+                        <a href="https://twitter.com/Ritikrana099" target="_blank"
                             class="home_social-icon">
                             <i class="uil uil-twitter-alt"></i>
                         </a>
@@ -108,7 +108,8 @@
                                 165.547 130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 
                                 129.362C2.45775 97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 
                                 -0.149132 97.9666 0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z" />
-                                <image x="10" y="1" class="home_blob-img" href="./images/about.jpg" />
+                                <image x="-20" y="-15" class="home_blob-img" href="./images/about.png"
+                                    preserveAspectRatio="xMidYMid slice" />
                             </g>
                         </svg>
                     </div>
@@ -656,7 +657,7 @@
                     <div class="contact_information">
                         <i class="uil uil-phone-alt contact_icon"></i>
 
-                        <div>
+                        <div id="contact-phone">
                             <h3 class="contact_title">Call Me</h3>
                             <span class="contact_subtitle">+91 9634843557</span>
                         </div>
@@ -695,20 +696,20 @@
                     <div class="contact_inputs grid">
                         <div class="contact_content">
                             <label for="name" class="contact_label">Name</label>
-                            <input name="name" type="text" class="contact_input">
+                            <input name="name" id="name" type="text" class="contact_input">
                         </div>
                         <div class="contact_content">
                             <label for="email" class="contact_label">Email</label>
-                            <input name="email" type="email" class="contact_input" required>
+                            <input name="email" id="email" type="email" class="contact_input" required>
                         </div>
                     </div>
                     <div class="contact_content">
                         <label for="project" class="contact_label">Project</label>
-                        <input name="project" type="text" class="contact_input">
+                        <input name="project" id="project" type="text" class="contact_input">
                     </div>
                     <div class="contact_content">
                         <label for="message" class="contact_label">Message</label>
-                        <textarea name="message" id="" cols="0" rows="7" class="contact_input"></textarea>
+                        <textarea name="message" id="message" cols="0" rows="7" class="contact_input"></textarea>
                     </div>
                     <div>
                         <button class="button button-flex" type="submit">Send Message
