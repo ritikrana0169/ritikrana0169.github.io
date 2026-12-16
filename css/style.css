@@ -331,19 +331,6 @@ img {
     transition: 0.5s;
 }
 
-#resume-button-1 {
-    font-family: 'Poppins', sans-serif;
-    font-size: var(--small-font-size);
-    font-weight: var(--font-medium);
-    color: var(--title-color);
-    background-color: transparent;
-    border: 0;
-    padding: 0 1.5rem 0;
-    transition: 0.5s;
-}
-/* #resume-button-2{
-    color: #b9732f;
-} */
 .nav_link:hover {
     color: var(--first-color);
 }
@@ -697,6 +684,11 @@ img {
 /*==================== PROJECTS ====================*/
 .portfolio_container {
     overflow: initial;
+}
+
+.soft_skills {
+    margin-top: 1.5rem;
+    color: var(--text-color);
 }
 
 .portfolio_content {

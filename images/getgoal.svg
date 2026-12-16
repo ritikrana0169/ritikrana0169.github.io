@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">GetGoal interview practice</title>
+  <desc id="desc">Illustration of a technical interview question with a microphone and response waveform.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#172651"/>
+      <stop offset="1" stop-color="#364d91"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="1">
+      <stop stop-color="#6ee7d2"/>
+      <stop offset="1" stop-color="#91b8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="24" fill="url(#bg)"/>
+  <circle cx="713" cy="77" r="145" fill="#fff" opacity=".035"/>
+  <circle cx="90" cy="423" r="170" fill="#fff" opacity=".035"/>
+  <text x="55" y="82" fill="#fff" font-family="Arial, sans-serif" font-size="36" font-weight="700">GetGoal</text>
+  <text x="56" y="117" fill="#afc5ed" font-family="Arial, sans-serif" font-size="19">AI interview practice</text>
+  <rect x="55" y="156" width="690" height="256" rx="20" fill="#f7f9ff"/>
+  <rect x="84" y="184" width="112" height="28" rx="14" fill="#dce9ff"/>
+  <text x="101" y="203" fill="#3154a0" font-family="Arial, sans-serif" font-size="14" font-weight="700">QUESTION</text>
+  <text x="84" y="251" fill="#24365f" font-family="Arial, sans-serif" font-size="23" font-weight="700">Explain a backend design decision</text>
+  <text x="84" y="282" fill="#24365f" font-family="Arial, sans-serif" font-size="23" font-weight="700">you made and why.</text>
+  <rect x="84" y="319" width="54" height="54" rx="27" fill="#3154a0"/>
+  <rect x="108" y="330" width="7" height="20" rx="3.5" fill="#fff"/>
+  <path d="M101 344a10 10 0 0 0 20 0m-10 10v7m-7 0h14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M167 347h18m14-12v24m14-17v10m14-26v42m14-34v26m14-18v10m14-30v50m14-22v14m14-28v42m14-34v26m14-19v12m14-26v40m14-17v8m14-24v24m14-12v0" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
+  <rect x="577" y="325" width="136" height="47" rx="23.5" fill="#3154a0"/>
+  <text x="605" y="355" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Get feedback</text>
+</svg>

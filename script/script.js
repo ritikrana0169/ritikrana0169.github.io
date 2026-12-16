@@ -25,6 +25,18 @@ function linkAction() {
 }
 navLink.forEach(n => n.addEventListener('click', linkAction));
 
+// Open the resume in a new tab and save a copy from the same user click.
+document.querySelectorAll('[data-resume-link]').forEach(link => {
+    link.addEventListener('click', () => {
+        const download = document.createElement('a');
+        download.href = link.href;
+        download.download = 'Ritik_Rana_Resume.pdf';
+        document.body.appendChild(download);
+        download.click();
+        download.remove();
+    });
+});
+
 
 
 /*==================== SKILLS ====================*/
@@ -61,8 +73,8 @@ tabs.forEach(tab => {
         })
         target.classList.add('qualification_active')
 
-        tab.forEach(tab => {
-            tab.classList.remove('qualification_active')
+        tabs.forEach(item => {
+            item.classList.remove('qualification_active')
         })
         tab.classList.add('qualification_active')
     })
@@ -81,11 +93,9 @@ function scrollActive() {
         const sectionTop = current.offsetTop - 50;
         sectionId = current.getAttribute('id')
 
-        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-            document.querySelector('.nav_menu a[href*=' + sectionId + ']').classList.add('active-link')
-        } else {
-            document.querySelector('.nav_menu a[href*=' + sectionId + ']').classList.remove('active-link')
-        }
+        const navItem = document.querySelector('.nav_menu a[href="#' + sectionId + '"]');
+        if (!navItem) return;
+        navItem.classList.toggle('active-link', scrollY > sectionTop && scrollY <= sectionTop + sectionHeight);
     })
 }
 window.addEventListener('scroll', scrollActive)
